@@ -1,1 +1,1 @@
-Welcome to the Scratch wiki!
+# Welcome to the Scratch wiki!
