@@ -1,1 +1,3 @@
-Sidebar entry 1
+[[Home]]
+
+[[My Page 2]]
