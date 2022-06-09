@@ -1,4 +1,4 @@
-# Welcome to the Scratch wiki!
+# Heading 1
 
 This is some text
 
@@ -14,7 +14,7 @@ Some more more text
 
 And some heading 4 text
 
-##### Heading 5 Text
+##### Heading 5 
 
 # The second Heading 1 
 
